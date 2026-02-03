@@ -1,8 +1,8 @@
 package routes
 
 import (
-	"go-gin-crud/database"
-	"go-gin-crud/utils"
+	"go-gin-gorm/database"
+	"go-gin-gorm/utils"
 
 	"github.com/gin-gonic/gin"
 )

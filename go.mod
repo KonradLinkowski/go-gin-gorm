@@ -1,4 +1,4 @@
-module go-gin-crud
+module go-gin-gorm
 
 go 1.25.6
 

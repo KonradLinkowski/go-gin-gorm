@@ -3,8 +3,8 @@ package main
 import (
 	"fmt"
 
-	"go-gin-crud/database"
-	"go-gin-crud/routes"
+	"go-gin-gorm/database"
+	"go-gin-gorm/routes"
 
 	"github.com/gin-gonic/gin"
 )

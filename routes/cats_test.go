@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"go-gin-crud/database"
+	"go-gin-gorm/database"
 
 	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/assert"
